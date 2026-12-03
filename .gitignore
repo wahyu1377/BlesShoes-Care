@@ -1,0 +1,39 @@
+# --- Agent / AI tooling (jangan masuk repo) ---
+.opencode/
+.cursor/
+.claude/
+.codex/
+.windsurf/
+.aider*
+*.aider*
+.gemini/
+
+# --- OS ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Editor ---
+.vscode/
+.idea/
+*.swp
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.env
+.env.local
+dist/
+build/
+.next/
+.cache/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Logs ---
+*.log
